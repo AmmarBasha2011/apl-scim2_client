@@ -1,20 +1,20 @@
 {
-  "name": "scim2_client",
-  "package": "scim2-client",
-  "version": "1.0.0",
-  "title": "مكتبة scim2_client — مكتبة scim2_client للغة APL للغة APL",
-  "description": "مكتبة scim2_client للغة APL. كلمات عربية للغة APL تلف حزمة scim2_client.",
-  "entry": "scim2_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scim2-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scim2_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scim2_client"
+ "name": "scim2_client",
+ "package": "scim2-client",
+ "version": "1.0.0",
+ "title": "مكتبة scim2_client للغة APL",
+ "description": "مكتبة scim2_client للغة APL. كلمات عربية للغة APL تلف حزمة scim2_client.",
+ "entry": "scim2_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scim2-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scim2_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scim2_client"
 }
